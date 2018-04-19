@@ -8,5 +8,7 @@ Request content:
 
 Response content:
 {
+    TEMPORARY_URL: "the picture temporary url",
+    STATUS: "the status code"
 }
 ```
