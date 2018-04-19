@@ -1,4 +1,4 @@
-URL: GET: /get/:picture_tmp_id
+URL: GET: ###/get/:picture_tmp_id
 
 ```
 Response content:
