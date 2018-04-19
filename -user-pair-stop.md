@@ -1,1 +1,0 @@
-/user/pair/stop
