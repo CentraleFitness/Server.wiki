@@ -3,12 +3,12 @@ URL: POST: /delete
 
 Request content:
 {
-    "token": "token",
-    "picture id": "the picture id"
+    TOKEN: "token",
+    PICUTRE_ID: "the picture id"
 }
 
 Response content:
 {
-    "code": "the status code"
+    STATUS: "the status code"
 }
 ```
