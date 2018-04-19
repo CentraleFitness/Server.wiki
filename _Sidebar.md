@@ -3,9 +3,9 @@
 + [2. Communication](https://github.com/CentraleFitness/Server/wiki/Communication)<br/>
     - [2.1 Routes API](https://github.com/CentraleFitness/Server/wiki/Routes-API)<br/>
         - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/registration)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/authentication)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/authentication-token)<br/>
+            - [registration](https://github.com/CentraleFitness/Server/wiki/registration)<br/>
+            - [authentication](https://github.com/CentraleFitness/Server/wiki/authentication)<br/>
+            - [authentication-token](https://github.com/CentraleFitness/Server/wiki/authentication-token)<br/>
             - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
             - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
             - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
