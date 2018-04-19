@@ -2,7 +2,7 @@ URL: POST: /module/get/ids
 ```
 Request content:
 {
-    API_KEY: "the api key",
+    APIKEY: "the api key",
     UUID: ["uuid1", "uuid1", ...]
 }
 
