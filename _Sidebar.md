@@ -22,4 +22,7 @@
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
             - [module-pair-stop](https://github.com/CentraleFitness/Server/wiki/module-pair-stop)<br/>
         - [Image](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
-            - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
+            - [store](https://github.com/CentraleFitness/Server/wiki/store)<br/>
+            - [generatetemporaryurl](https://github.com/CentraleFitness/Server/wiki/generatetemporaryurl)<br/>
+            - [delete](https://github.com/CentraleFitness/Server/wiki/delete)<br/>
+            - [get :picture_tmp_id](https://github.com/CentraleFitness/Server/wiki/get)<br/>
