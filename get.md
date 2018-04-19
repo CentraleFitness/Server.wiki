@@ -1,0 +1,1 @@
+/get/:picture_tmp_id
