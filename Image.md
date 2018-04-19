@@ -1,11 +1,11 @@
 Image api routes
 ```
 Aliases:
-STATUS="code": string
-TOKEN="token": string
-TEMPORARY_URL="temporary url": string
-PICUTRE_ID="picture id": string
-B64_PICTURE="base64 picture": string
+STATUS="code"
+TOKEN="token"
+TEMPORARY_URL="temporary url"
+PICUTRE_ID="picture id"
+B64_PICTURE="base64 picture"
 
 GENERIC_OK="001", "ok"
 GENERIC_KO="401", "ko"
