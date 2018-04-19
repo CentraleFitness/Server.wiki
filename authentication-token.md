@@ -1,5 +1,5 @@
 URL: POST: /authentication/token
-
+```
 Request content:
 {
 }
@@ -7,3 +7,4 @@ Request content:
 Response content:
 {
 }
+```
