@@ -1,6 +1,5 @@
-```
 URL: POST: /delete
-
+```
 Request content:
 {
     TOKEN: "token",
