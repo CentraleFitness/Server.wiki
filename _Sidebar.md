@@ -6,16 +6,16 @@
             - [registration](https://github.com/CentraleFitness/Server/wiki/registration)<br/>
             - [authentication](https://github.com/CentraleFitness/Server/wiki/authentication)<br/>
             - [authentication-token](https://github.com/CentraleFitness/Server/wiki/authentication-token)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
-            - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
+            - [user-get-profile](https://github.com/CentraleFitness/Server/wiki/user-get-profile)<br/>
+            - [user-get-picture](https://github.com/CentraleFitness/Server/wiki/user-get-picture)<br/>
+            - [user-update-profile](https://github.com/CentraleFitness/Server/wiki/user-update-profile)<br/>
+            - [user-update-password](https://github.com/CentraleFitness/Server/wiki/user-update-password)<br/>
+            - [user-update-picture](https://github.com/CentraleFitness/Server/wiki/user-update-picture)<br/>
+            - [user-pair-start](https://github.com/CentraleFitness/Server/wiki/user-pair-start)<br/>
+            - [user-pair-stop](https://github.com/CentraleFitness/Server/wiki/user-pair-stop)<br/>
+            - [user-get-instantproduction](https://github.com/CentraleFitness/Server/wiki/user-get-instantproduction)<br/>
+            - [get-events](https://github.com/CentraleFitness/Server/wiki/get-events)<br/>
+            - [get-eventpreview](https://github.com/CentraleFitness/Server/wiki/get-eventpreview)<br/>
+            - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
         - [Module](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
         - [Image](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
