@@ -1,9 +1,6 @@
 URL: GET: /get/:picture_tmp_id
 
-Request content:
-{
-}
-
 Response content:
 {
+    "base64 picture": "the picture in base 64"
 }
