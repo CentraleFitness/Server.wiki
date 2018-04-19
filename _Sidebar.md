@@ -18,8 +18,8 @@
             - [get-eventpreview](https://github.com/CentraleFitness/Server/wiki/-get-eventpreview)<br/>
             - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/-get-eventusers)<br/>
         - [Module](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
-            - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/-module-get-ids)<br/>
-            - [module-production-send](https://github.com/CentraleFitness/Server/wiki/-module-production-send)<br/>
-            - [module-pair-stop](https://github.com/CentraleFitness/Server/wiki/-module-pair-stop)<br/>
+            - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
+            - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
+            - [module-pair-stop](https://github.com/CentraleFitness/Server/wiki/module-pair-stop)<br/>
         - [Image](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
-            - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/-get-eventusers)<br/>
+            - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
