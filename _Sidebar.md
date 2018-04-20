@@ -2,7 +2,7 @@
 + [1. General](https://github.com/CentraleFitness/Server/wiki/General)<br/>
 + [2. Communication](https://github.com/CentraleFitness/Server/wiki/Communication)<br/>
     - [2.1 Routes API](https://github.com/CentraleFitness/Server/wiki/Routes-API)<br/>
-        - [Mobile](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
+        - [Mobile (+aliases)](https://github.com/CentraleFitness/Server/wiki/Mobile)<br/>
             - [registration](https://github.com/CentraleFitness/Server/wiki/registration)<br/>
             - [authentication](https://github.com/CentraleFitness/Server/wiki/authentication)<br/>
             - [authentication-token](https://github.com/CentraleFitness/Server/wiki/authentication-token)<br/>
@@ -17,11 +17,11 @@
             - [get-events](https://github.com/CentraleFitness/Server/wiki/get-events)<br/>
             - [get-eventpreview](https://github.com/CentraleFitness/Server/wiki/get-eventpreview)<br/>
             - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
-        - [Module](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
+        - [Module (+aliases)](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
             - [module-pair-stop](https://github.com/CentraleFitness/Server/wiki/module-pair-stop)<br/>
-        - [Image](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
+        - [Image (+aliases)](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
             - [store](https://github.com/CentraleFitness/Server/wiki/store)<br/>
             - [generatetemporaryurl](https://github.com/CentraleFitness/Server/wiki/generatetemporaryurl)<br/>
             - [delete](https://github.com/CentraleFitness/Server/wiki/delete)<br/>
