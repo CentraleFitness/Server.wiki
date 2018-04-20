@@ -1,10 +1,12 @@
-URL: POST: /authentication/token
-
+URL: POST: /user/pair/stop
+````
 Request content:
 {
+    TOKEN: "the token"
 }
 
 Response content:
 {
+    STATUS: "the status code"
 }
-/user/pair/stop
+````
