@@ -22,6 +22,7 @@ EVENTPICTURE="picture"
 EVENTSTARTDATE="start date"
 EVENTENDDATE="end date"
 EVENTUSERREGISTERED="user_registered"
+EVENTUSERS="users"
 
 GENERIC_OK="001", "ok"
 REG_SUCCESS="101", "registration successful"
