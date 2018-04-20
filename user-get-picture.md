@@ -1,5 +1,5 @@
-URL: POST: /authentication/token
-
+URL: POST: /user/get/picture
+````
 Request content:
 {
 }
@@ -7,4 +7,4 @@ Request content:
 Response content:
 {
 }
-/user/get/picture
+````
