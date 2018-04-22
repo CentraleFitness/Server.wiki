@@ -12,6 +12,10 @@ COMMAND_PARAMS="params"
 PRODUCTION="production"
 
 SET_MODULE_ID="setModuleId"
+Def: 
+{
+    SET_MODULE_ID: ["the module uuid", "the new module session id]
+}
 
 GENERIC_OK="001", "ok"
 GENERIC_KO="401", "ko"
