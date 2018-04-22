@@ -21,7 +21,7 @@
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
             - [module-pair-stop](https://github.com/CentraleFitness/Server/wiki/module-pair-stop)<br/>
-        - [Image (+aliases)](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
+        - [Image (+aliases +commands)](https://github.com/CentraleFitness/Server/wiki/Image)<br/>
             - [store](https://github.com/CentraleFitness/Server/wiki/store)<br/>
             - [generatetemporaryurl](https://github.com/CentraleFitness/Server/wiki/generatetemporaryurl)<br/>
             - [delete](https://github.com/CentraleFitness/Server/wiki/delete)<br/>
