@@ -14,8 +14,9 @@ Response content:
 {
     STATUS: "the status code",
     COMMAND: [
-               {"cmd1": [params]},
-               {"cmd2": [params]},
+               ["cmdName1", param1, param2, ...],
+               ["cmdName2", param1, param2, ...],
+               ...
              ]
 }
 ```
