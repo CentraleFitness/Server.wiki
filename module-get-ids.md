@@ -9,10 +9,11 @@ Request content:
 Response content:
 {
     STATUS: "the status code",
-    MODULEIDS: ["moduleId1", "moduleId2", ...]
+    MODULEIDS: ["moduleId1", "moduleId2", ...],
     COMMAND: [
-               {"cmd1": [params]},
-               {"cmd2": [params]},
+               ["cmdName1", param1, param2, ...],
+               ["cmdName2", param1, param2, ...],
+               ...
              ]
 }
 ```
