@@ -11,13 +11,11 @@ COMMAND_NAME="cmd"
 COMMAND_PARAMS="params"
 PRODUCTION="production"
 
-SET_MODULE_ID="setModuleId"
-Def: 
-{
-    SET_MODULE_ID: ["the module uuid", "the new module session id]
-}
-
 GENERIC_OK="001", "ok"
 GENERIC_KO="401", "ko"
 INTERNAL_SERVER_ERROR="666", "Internal server error"
+
+Commands:
+SET_MODULE_ID="setModuleId"; param1="the module uuid", param2="the new module session id"
+
 ```
