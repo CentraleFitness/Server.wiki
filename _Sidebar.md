@@ -17,6 +17,10 @@
             - [get-events](https://github.com/CentraleFitness/Server/wiki/get-events)<br/>
             - [get-eventpreview](https://github.com/CentraleFitness/Server/wiki/get-eventpreview)<br/>
             - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
+            - [affiliate](https://github.com/CentraleFitness/Server/wiki/affiliate)<br/>
+            - [get-affiliattion](https://github.com/CentraleFitness/Server/wiki/get-affiliation)<br/>
+            - [get-posts](https://github.com/CentraleFitness/Server/wiki/get-posts)<br/>
+            - [get-postcontent](https://github.com/CentraleFitness/Server/wiki/get-postcontent)<br/>
         - [Module (+aliases +commands)](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
