@@ -23,6 +23,7 @@ EVENTSTARTDATE="start date"
 EVENTENDDATE="end date"
 EVENTUSERREGISTERED="user_registered"
 EVENTUSERS="users"
+AFFILIATION_TOKEN="affiliation token"
 
 GENERIC_OK="001", "ok"
 REG_SUCCESS="101", "registration successful"
