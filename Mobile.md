@@ -26,6 +26,8 @@ EVENTUSERS="users"
 AFFILIATION_TOKEN="affiliation token"
 SPORTCENTERID="sport center id"
 TARGERID="target id"
+POSTS="posts"
+POSTID="post id"
 
 GENERIC_OK="001", "ok"
 REG_SUCCESS="101", "registration successful"
