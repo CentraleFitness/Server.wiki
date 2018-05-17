@@ -17,7 +17,7 @@
             - [get-events](https://github.com/CentraleFitness/Server/wiki/get-events)<br/>
             - [get-eventpreview](https://github.com/CentraleFitness/Server/wiki/get-eventpreview)<br/>
             - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
-            - [event-registration](https://github.com/CentraleFitness/wiki/event-registration)<br/>
+            - [event-registration](https://github.com/CentraleFitness/Server/wiki/event-registration)<br/>
             - [affiliate](https://github.com/CentraleFitness/Server/wiki/affiliate)<br/>
             - [get-affiliattion](https://github.com/CentraleFitness/Server/wiki/get-affiliation)<br/>
             - [get-posts](https://github.com/CentraleFitness/Server/wiki/get-posts)<br/>
