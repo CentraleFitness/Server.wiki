@@ -1,6 +1,6 @@
-````
 URL: POST: /event/registration
 
+````
 Request content:
 {
     TOKEN: "the token",
