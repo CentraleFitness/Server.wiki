@@ -1,3 +1,4 @@
+````
 URL: POST: /event/registration
 {
     TOKEN: "the token",
