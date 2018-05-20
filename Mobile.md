@@ -32,6 +32,7 @@ POSTTYPE="post type"
 POSTICON="post icon"
 POSTDATE="post date"
 POSTCONTENT="post content"
+ISREG="isreg"
 
 GENERIC_OK="001", "ok"
 REG_SUCCESS="101", "registration successful"
