@@ -10,6 +10,6 @@ Request content:
 Response content:
 {
     STATUS: "the status code",
-    EVENTS: [sessionsid1, sessionid2, ...]
+    SESSIONID: [sessionsid1, sessionid2, ...]
 }
 ````
