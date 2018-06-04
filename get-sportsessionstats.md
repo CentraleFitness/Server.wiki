@@ -9,8 +9,7 @@ Request content:
 Response content:
 {
     STATUS: "the status code",
-    TYPE: "the machine type",
-    DATE: "the session date",
-    DURATION: 15 //minutes
+    PRODUCTION: [153.4, 123.2, 17.6, 54.1, 89.8, ...],
+    MAX: 180.2
 }
 ````
