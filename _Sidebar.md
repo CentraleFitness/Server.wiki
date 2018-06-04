@@ -22,6 +22,8 @@
             - [get-affiliattion](https://github.com/CentraleFitness/Server/wiki/get-affiliation)<br/>
             - [get-posts](https://github.com/CentraleFitness/Server/wiki/get-posts)<br/>
             - [get-postcontent](https://github.com/CentraleFitness/Server/wiki/get-postcontent)<br/>
+            - [get-sportsessions](https://github.com/CentraleFitness/Server/wiki/get-sportsessions)<br/>
+            - [get-sportsession](https://github.com/CentraleFitness/Server/wiki/get-sportsession)<br/>
         - [Module (+aliases +commands)](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
