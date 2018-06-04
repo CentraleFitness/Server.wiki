@@ -36,6 +36,7 @@ ISREG="isreg"
 TYPE="type"
 DATE="date"
 DURATION="duration"
+MAX="max"
 
 GENERIC_OK="001", "ok"
 REG_SUCCESS="101", "registration successful"
