@@ -1,4 +1,4 @@
-URL: POST: /get/sportsessions
+URL: POST: /get/sportsession
 ````
 Request content:
 {
