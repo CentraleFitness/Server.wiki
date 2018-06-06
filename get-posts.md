@@ -11,6 +11,10 @@ Request content:
 Response content:
 {
     STATUS: "the status code",
-    POSTS: ["postid1", "postid2", ...]
+    POSTS: [
+               { POSTID:"postid1", POSTTYPE:"type"}, 
+               { POSTID:"postid2", POSTTYPE:"type"},
+               ...
+           ]
 }
 ````
