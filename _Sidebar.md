@@ -41,7 +41,7 @@
             - [(WIP)customProgram-delete](https://github.com/CentraleFitness/Server/wiki/customProgram-delete)<br/>
             - [customProgram-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-get-range)<br/>
             - [customProgram-get-preview](https://github.com/CentraleFitness/Server/wiki/customProgram-get-preview)<br/>
-            - [(WIP)customProgram-get-steps](https://github.com/CentraleFitness/Server/wiki/customProgram-get-steps)<br/>
+            - [customProgram-get-steps](https://github.com/CentraleFitness/Server/wiki/customProgram-get-steps)<br/>
             - [(WIP)customProgram-fav-add](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-add)<br/>
             - [(WIP)customProgram-fav-remove](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-remove)<br/>
             - [(WIP)customProgram-fav-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-range)<br/>
