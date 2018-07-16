@@ -25,6 +25,23 @@
             - [get-sportsessions](https://github.com/CentraleFitness/Server/wiki/get-sportsessions)<br/>
             - [get-sportsession](https://github.com/CentraleFitness/Server/wiki/get-sportsession)<br/>
             - [get-sportsessionstats](https://github.com/CentraleFitness/Server/wiki/get-sportsessionstats)<br/>
+            - [post-create](https://github.com/CentraleFitness/Server/wiki/post-create)<br/>
+            - [post-delete](https://github.com/CentraleFitness/Server/wiki/post-delete)<br/>
+            - [post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
+            - [post-comment](https://github.com/CentraleFitness/Server/wiki/post-comment)<br/>
+            - [challenge-create](https://github.com/CentraleFitness/Server/wiki/challenge-create)<br/>
+            - [challenge-invite](https://github.com/CentraleFitness/Server/wiki/challenge-invite)<br/>
+            - [challenge-invite-answer](https://github.com/CentraleFitness/Server/wiki/challenge-invite-answer)<br/>
+            - [challenge-get-range](https://github.com/CentraleFitness/Server/wiki/challenge-get-range)<br/>
+            - [challenge-complete](https://github.com/CentraleFitness/Server/wiki/challenge-complete)<br/>
+            - [challenge-quit](https://github.com/CentraleFitness/Server/wiki/challenge-quit)<br/>
+            - [customProgram-create](https://github.com/CentraleFitness/Server/wiki/customProgram-create)<br/>
+            - [customProgram-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-get-range)<br/>
+            - [customProgram-get-preview](https://github.com/CentraleFitness/Server/wiki/customProgram-get-preview)<br/>
+            - [customProgram-get-steps](https://github.com/CentraleFitness/Server/wiki/customProgram-get-steps)<br/>
+            - [customProgram-fav-add](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-add)<br/>
+            - [customProgram-fav-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-range)<br/>
+            - [customProgram-fav-get-all](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-all)<br/>
         - [Module (+aliases +commands)](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
