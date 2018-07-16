@@ -3,9 +3,9 @@ URL: POST: /customProgram-get-range
 Request content:
 {
     TOKEN: "the token",
-    SPORTCENTERID: "",
-    START:
-    END:
+    SPORTCENTERID: "the sport center id",
+    START: 12, //start from the 12th custom program
+    END: 10 //get 10 custom programs from the START (12->22 here)
     FILTERS: { 
                   FAVORITES="favorites"
                   NAME="name"
