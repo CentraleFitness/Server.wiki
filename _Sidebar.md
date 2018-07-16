@@ -45,7 +45,6 @@
             - [(WIP)customProgram-fav-add](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-add)<br/>
             - [(WIP)customProgram-fav-remove](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-remove)<br/>
             - [(WIP)customProgram-fav-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-range)<br/>
-            - [(WIP)customProgram-fav-get-all](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-all)<br/>
         - [Module (+aliases +commands)](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
