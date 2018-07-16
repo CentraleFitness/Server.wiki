@@ -47,6 +47,7 @@ CUSTOMPROGRAMS="custom programs"
 CUSTOMPROGRAMID="custom program id"
 LOGO="logo"
 NEEDAUTH="need auth"
+STEPS="steps"
 
 
 Errors:
