@@ -1,0 +1,12 @@
+URL: POST: /challenge-invite
+````
+Request content:
+{
+    TOKEN: "the token"
+}
+
+Response content:
+{
+    STATUS: "the status code"
+}
+````
