@@ -39,7 +39,7 @@
             - [(WIP)challenge-quit](https://github.com/CentraleFitness/Server/wiki/challenge-quit)<br/>
             - [(WIP)customProgram-create](https://github.com/CentraleFitness/Server/wiki/customProgram-create)<br/>
             - [(WIP)customProgram-delete](https://github.com/CentraleFitness/Server/wiki/customProgram-delete)<br/>
-            - [(WIP)customProgram-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-get-range)<br/>
+            - [customProgram-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-get-range)<br/>
             - [(WIP)customProgram-get-preview](https://github.com/CentraleFitness/Server/wiki/customProgram-get-preview)<br/>
             - [(WIP)customProgram-get-steps](https://github.com/CentraleFitness/Server/wiki/customProgram-get-steps)<br/>
             - [(WIP)customProgram-fav-add](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-add)<br/>
