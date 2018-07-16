@@ -37,7 +37,16 @@ TYPE="type"
 DATE="date"
 DURATION="duration"
 MAX="max"
+FILTERS="filters"
+FAVORITES="favorites"
+NAME="name"
+NOTE="note"
+CREATOR="creator"
+NBSTEPS="nbsteps"
+CUSTOMPROGRAMS="custom programs"
 
+
+Errors:
 GENERIC_OK="001", "ok"
 REG_SUCCESS="101", "registration successful"
 REG_ERROR_LOGIN_TAKEN="301", "registration failed, login already taken"
