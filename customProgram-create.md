@@ -1,4 +1,4 @@
-URL: POST: /customProgram-delete
+URL: POST: /customProgram-create
 ````
 Request content:
 {
