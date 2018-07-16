@@ -44,6 +44,9 @@ NOTE="note"
 CREATOR="creator"
 NBSTEPS="nbsteps"
 CUSTOMPROGRAMS="custom programs"
+CUSTOMPROGRAMID="custom program id"
+LOGO="logo"
+NEEDAUTH="need auth"
 
 
 Errors:
