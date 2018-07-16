@@ -19,6 +19,6 @@ Request content:
 Response content:
 {
     STATUS: "the status code",
-    CUSTOMPROGRAMS: [["id", "name", isFavoriteBool], ...]
+    CUSTOMPROGRAMS: [{CUSTOMPROGRAMID: "the id", NAME: "the name", FAVORITE: true/false}, ...]
 }
 ````
