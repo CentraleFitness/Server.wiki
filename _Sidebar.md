@@ -28,7 +28,9 @@
             - [post-create](https://github.com/CentraleFitness/Server/wiki/post-create)<br/>
             - [post-delete](https://github.com/CentraleFitness/Server/wiki/post-delete)<br/>
             - [post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
-            - [post-comment](https://github.com/CentraleFitness/Server/wiki/post-comment)<br/>
+            - [post-comment-create](https://github.com/CentraleFitness/Server/wiki/post-comment-create)<br/>
+            - [post-comment-delete](https://github.com/CentraleFitness/Server/wiki/post-comment-delete)<br/>
+            - [post-comment-get-range](https://github.com/CentraleFitness/Server/wiki/post-comment-get-range)<br/>
             - [challenge-create](https://github.com/CentraleFitness/Server/wiki/challenge-create)<br/>
             - [challenge-invite](https://github.com/CentraleFitness/Server/wiki/challenge-invite)<br/>
             - [challenge-invite-answer](https://github.com/CentraleFitness/Server/wiki/challenge-invite-answer)<br/>
