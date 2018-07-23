@@ -30,7 +30,7 @@
             - [post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
             - [post-comment-create](https://github.com/CentraleFitness/Server/wiki/post-comment-create)<br/>
             - [post-comment-delete](https://github.com/CentraleFitness/Server/wiki/post-comment-delete)<br/>
-            - [(WIP)post-comment-get-range](https://github.com/CentraleFitness/Server/wiki/post-comment-get-range)<br/>
+            - [post-comment-get-range](https://github.com/CentraleFitness/Server/wiki/post-comment-get-range)<br/>
             - [(WIP)challenge-create](https://github.com/CentraleFitness/Server/wiki/challenge-create)<br/>
             - [(WIP)challenge-invite](https://github.com/CentraleFitness/Server/wiki/challenge-invite)<br/>
             - [(WIP)challenge-invite-answer](https://github.com/CentraleFitness/Server/wiki/challenge-invite-answer)<br/>
