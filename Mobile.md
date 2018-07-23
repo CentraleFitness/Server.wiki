@@ -50,6 +50,8 @@ NEEDAUTH="need auth"
 STEPS="steps"
 COMMENTCONTENT="comment content"
 COMMENTID="comment id"
+RANGE="range"
+COMMENTS="comments"
 
 
 Errors:
