@@ -55,6 +55,8 @@ COMMENTS="comments"
 CHALLENGEID="challenge id"
 CHALLENGECOND="challenge condition"
 CHALLENGEANSWER="challenge answer"
+CHALLENGETITLE="challenge title"
+CHALLENGECONTENT="challenge content"
 
 
 Errors:
