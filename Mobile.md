@@ -48,6 +48,8 @@ CUSTOMPROGRAMID="custom program id"
 LOGO="logo"
 NEEDAUTH="need auth"
 STEPS="steps"
+COMMENTCONTENT="comment content"
+COMMENTID="comment id"
 
 
 Errors:
