@@ -52,6 +52,9 @@ COMMENTCONTENT="comment content"
 COMMENTID="comment id"
 RANGE="range"
 COMMENTS="comments"
+CHALLENGEID="challenge id"
+CHALLENGECOND="challenge condition"
+CHALLENGEANSWER="challenge answer"
 
 
 Errors:
