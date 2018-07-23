@@ -26,10 +26,10 @@
             - [get-sportsession](https://github.com/CentraleFitness/Server/wiki/get-sportsession)<br/>
             - [get-sportsessionstats](https://github.com/CentraleFitness/Server/wiki/get-sportsessionstats)<br/>
             - [post-create](https://github.com/CentraleFitness/Server/wiki/post-create)<br/>
-            - [(WIP)post-delete](https://github.com/CentraleFitness/Server/wiki/post-delete)<br/>
-            - [(WIP)post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
-            - [(WIP)post-comment-create](https://github.com/CentraleFitness/Server/wiki/post-comment-create)<br/>
-            - [(WIP)post-comment-delete](https://github.com/CentraleFitness/Server/wiki/post-comment-delete)<br/>
+            - [post-delete](https://github.com/CentraleFitness/Server/wiki/post-delete)<br/>
+            - [post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
+            - [post-comment-create](https://github.com/CentraleFitness/Server/wiki/post-comment-create)<br/>
+            - [post-comment-delete](https://github.com/CentraleFitness/Server/wiki/post-comment-delete)<br/>
             - [(WIP)post-comment-get-range](https://github.com/CentraleFitness/Server/wiki/post-comment-get-range)<br/>
             - [(WIP)challenge-create](https://github.com/CentraleFitness/Server/wiki/challenge-create)<br/>
             - [(WIP)challenge-invite](https://github.com/CentraleFitness/Server/wiki/challenge-invite)<br/>
