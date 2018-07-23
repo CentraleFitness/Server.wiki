@@ -25,7 +25,7 @@
             - [get-sportsessions](https://github.com/CentraleFitness/Server/wiki/get-sportsessions)<br/>
             - [get-sportsession](https://github.com/CentraleFitness/Server/wiki/get-sportsession)<br/>
             - [get-sportsessionstats](https://github.com/CentraleFitness/Server/wiki/get-sportsessionstats)<br/>
-            - [(WIP)post-create](https://github.com/CentraleFitness/Server/wiki/post-create)<br/>
+            - [post-create](https://github.com/CentraleFitness/Server/wiki/post-create)<br/>
             - [(WIP)post-delete](https://github.com/CentraleFitness/Server/wiki/post-delete)<br/>
             - [(WIP)post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
             - [(WIP)post-comment-create](https://github.com/CentraleFitness/Server/wiki/post-comment-create)<br/>
