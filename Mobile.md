@@ -57,7 +57,7 @@ CHALLENGECOND="challenge condition"
 CHALLENGEANSWER="challenge answer"
 CHALLENGETITLE="challenge title"
 CHALLENGECONTENT="challenge content"
-
+LIKES="likes"
 
 Errors:
 GENERIC_OK="001", "ok"
