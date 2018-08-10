@@ -8,6 +8,7 @@ Request content:
 
 Response content:
 {
-    STATUS: "the status code"
+    STATUS: "the status code",
+    LIKES: 15 //the number of likes
 }
 ````
