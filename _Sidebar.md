@@ -28,6 +28,7 @@
             - [post-create](https://github.com/CentraleFitness/Server/wiki/post-create)<br/>
             - [post-delete](https://github.com/CentraleFitness/Server/wiki/post-delete)<br/>
             - [post-like](https://github.com/CentraleFitness/Server/wiki/post-like)<br/>
+            - [post-get-likes](https://github.com/CentraleFitness/Server/wiki/post-get-likes)<br/>
             - [post-comment-create](https://github.com/CentraleFitness/Server/wiki/post-comment-create)<br/>
             - [post-comment-delete](https://github.com/CentraleFitness/Server/wiki/post-comment-delete)<br/>
             - [post-comment-get-range](https://github.com/CentraleFitness/Server/wiki/post-comment-get-range)<br/>
