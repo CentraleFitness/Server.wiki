@@ -8,6 +8,6 @@ Request content:
 Response content:
 {
     STATUS: "the status code",
-    CUSTOMPROGRAMS: [{CUSTOMPROGRAMID: "the id", NAME: "the name", FAVORITE: true/false}, ...]
+    CUSTOMPROGRAMS: [{CUSTOMPROGRAMID: "the id", NAME: "the name"}, ...]
 }
 ````
