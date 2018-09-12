@@ -12,6 +12,7 @@ Request content:
 
 Response content:
 {
-    STATUS: "the status code"
+    STATUS: "the status code",
+    CUSTOMPROGRAMID: "the custom program id"
 }
 ````
