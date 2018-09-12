@@ -38,14 +38,14 @@
             - [(WIP)challenge-get-range](https://github.com/CentraleFitness/Server/wiki/challenge-get-range)<br/>
             - [(WIP)challenge-complete](https://github.com/CentraleFitness/Server/wiki/challenge-complete)<br/>
             - [(WIP)challenge-quit](https://github.com/CentraleFitness/Server/wiki/challenge-quit)<br/>
-            - [(WIP)customProgram-create](https://github.com/CentraleFitness/Server/wiki/customProgram-create)<br/>
-            - [(WIP)customProgram-delete](https://github.com/CentraleFitness/Server/wiki/customProgram-delete)<br/>
+            - [customProgram-create](https://github.com/CentraleFitness/Server/wiki/customProgram-create)<br/>
+            - [customProgram-delete](https://github.com/CentraleFitness/Server/wiki/customProgram-delete)<br/>
             - [customProgram-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-get-range)<br/>
             - [customProgram-get-preview](https://github.com/CentraleFitness/Server/wiki/customProgram-get-preview)<br/>
             - [customProgram-get-steps](https://github.com/CentraleFitness/Server/wiki/customProgram-get-steps)<br/>
-            - [(WIP)customProgram-fav-add](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-add)<br/>
-            - [(WIP)customProgram-fav-remove](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-remove)<br/>
-            - [(WIP)customProgram-fav-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-range)<br/>
+            - [customProgram-fav-add](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-add)<br/>
+            - [customProgram-fav-remove](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-remove)<br/>
+            - [customProgram-fav-get-range](https://github.com/CentraleFitness/Server/wiki/customProgram-fav-get-range)<br/>
         - [Module (+aliases +commands)](https://github.com/CentraleFitness/Server/wiki/Module)<br/>
             - [module-get-ids](https://github.com/CentraleFitness/Server/wiki/module-get-ids)<br/>
             - [module-production-send](https://github.com/CentraleFitness/Server/wiki/module-production-send)<br/>
