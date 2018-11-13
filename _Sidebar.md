@@ -14,11 +14,13 @@
             - [user-pair-start](https://github.com/CentraleFitness/Server/wiki/user-pair-start)<br/>
             - [user-pair-stop](https://github.com/CentraleFitness/Server/wiki/user-pair-stop)<br/>
             - [user-get-instantproduction](https://github.com/CentraleFitness/Server/wiki/user-get-instantproduction)<br/>
+            - [user-get-total-production](https://github.com/CentraleFitness/Server/wiki/user-get-total-production)<br/>
             - [get-events](https://github.com/CentraleFitness/Server/wiki/get-events)<br/>
             - [get-eventpreview](https://github.com/CentraleFitness/Server/wiki/get-eventpreview)<br/>
             - [get-eventusers](https://github.com/CentraleFitness/Server/wiki/get-eventusers)<br/>
             - [event-registration](https://github.com/CentraleFitness/Server/wiki/event-registration)<br/>
             - [affiliate](https://github.com/CentraleFitness/Server/wiki/affiliate)<br/>
+            - [un-affiliate](https://github.com/CentraleFitness/Server/wiki/un-affiliate)<br/>
             - [get-affiliattion](https://github.com/CentraleFitness/Server/wiki/get-affiliation)<br/>
             - [get-posts](https://github.com/CentraleFitness/Server/wiki/get-posts)<br/>
             - [get-postcontent](https://github.com/CentraleFitness/Server/wiki/get-postcontent)<br/>
